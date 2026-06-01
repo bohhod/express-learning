@@ -1,0 +1,11 @@
+npm init
+npm i express mongoose body-parser bcrypt
+
+__________ auto run server _______________________
+npm i nodemon -D
+"scripts": {
+    "dev": "nodemon server.js"} // package.json
+npm run dev
+___________________________________________
+
+"type": "module"    // package.json
